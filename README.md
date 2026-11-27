@@ -14,6 +14,9 @@
       <p align="center">
         <img src="https://komarev.com/ghpvc/?username=CihanTAYLAN&color=6366f1&style=for-the-badge&label=Profile+Views" alt="Profile Views" />
       </p>
+      <p align="center">
+        <a href="https://gitscout.io/u/cihantaylan"><img src="https://gitscout.io/badge/cihantaylan.png?size=medium" alt="Gitscout" width="220"></a>
+      </p>
     </td>
   </tr>
 
