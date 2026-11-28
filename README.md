@@ -31,8 +31,8 @@
 
   <tr border="0">
     <td valign="top" width="50%" align="center">
-      <h2>📈 Contribution Graph</h2>
-      <img src="https://github-readme-activity-graph.vercel.app/graph?username=CihanTAYLAN&theme=tokyo-night&hide_border=true&area=true" alt="Activity Graph" />
+      <h2>📊 GitHub Stats</h2>
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=CihanTAYLAN&theme=tokyonight" alt="GitHub Stats" />
     </td>
     <td valign="top" width="50%" align="center">
       <h2>🔥 Contribution Streak</h2>
@@ -41,24 +41,13 @@
   </tr>
 
   <tr border="0">
-    <td valign="top" width="50%" align="center" border="0">
-      <h2>📊 GitHub Stats</h2>
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=CihanTAYLAN&theme=tokyonight" alt="GitHub Stats" />
-    </td>
-    <td valign="top" width="50%" align="center" border="0">
+    <td valign="top" width="50%" align="center">
       <h2>🗣️ Most Used Languages</h2>
       <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=CihanTAYLAN&theme=tokyonight&exclude=HTML,CSS,SCSS,Less,Vue,Handlebars,EJS" alt="Most Used Languages" />
     </td>
-  </tr>
-
-  <tr border="0">
-    <td valign="top" width="50%" align="center" border="0">
+    <td valign="top" width="50%" align="center">
       <h2>💻 Top Languages by Commit</h2>
       <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=CihanTAYLAN&theme=tokyonight&exclude=HTML,CSS,SCSS,Less,Vue,Handlebars,EJS" alt="Top Languages by Commit" />
-    </td>
-    <td valign="top" width="50%" align="center" border="0">
-      <h2>📦 Repositories</h2>
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=CihanTAYLAN&theme=tokyonight&exclude=HTML,CSS,SCSS,Less,Vue,Handlebars,EJS" alt="Repos Per Language" />
     </td>
   </tr>
 
